@@ -1,6 +1,6 @@
-# Nokia E72 — Transparent Home Screen Bars (ROMPatcher+)
+# Nokia E72 Fullscreen Wallpaper (ROMPatcher+)
 
-A surgical **2-byte ROMPatcher+ (.rmp) patch** for the **Nokia E72** (Symbian OS 9.3 / S60 3rd Edition Feature Pack 2, 320×240 QVGA landscape) that makes the top **Status Pane** and bottom **Softkey / Control Pane** completely transparent on the Home Screen whenever a custom wallpaper is set.
+A surgical **2-byte ROMPatcher+ (`.rmp`) patch** enabling **true fullscreen custom wallpapers on the Nokia E72** (Symbian OS 9.3 / S60 3rd Edition Feature Pack 2, 320×240 QVGA landscape) by making the top **Status Pane** and bottom **Softkey / Control Pane** completely transparent on the Home Screen.
 
 Tested and verified on real Nokia E72 hardware.
 
