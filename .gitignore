@@ -1,0 +1,15 @@
+# Never commit proprietary Symbian ROM dumps or skin binaries
+*.dll
+*.exe
+*.skn
+*.mif
+*.mbm
+*.rsc
+*.sis
+*.sisx
+
+# Python cache
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
