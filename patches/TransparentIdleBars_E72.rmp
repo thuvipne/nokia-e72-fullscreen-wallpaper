@@ -1,0 +1,6 @@
+; TransparentIdleBars_E72.rmp
+; Nokia E72 (Symbian OS 9.3 / S60v3 FP2, 320x240) - Transparent Top & Bottom Home Screen Bars
+; Skips drawing masked theme bar overlays on top of a custom fullscreen wallpaper
+; in AknsDrawUtils::Background (sys\bin\aknskins.dll @ VA 0x81e2b2e2 / offset 0x0019c2).
+; Safe: menus, apps, and default theme backgrounds (when no wallpaper is set) remain unchanged.
+SnR:sys\bin\aknskins.dll:F069002859D00027079706F0D0EE:F069002859D040E0079706F0D0EE
